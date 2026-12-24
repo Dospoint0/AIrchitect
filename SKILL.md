@@ -1,6 +1,6 @@
 ---
 name: icm-architect
-description: Design a process, idea or body of knowledge into an ICM (Interpretable Context Methodology) workspace, where folder structure is the agent architecture, or restructure an existing folder, repo or vault into one. Use for "make this an ICM", "ICM this", "build me a workspace", "structure this for agents", "map this repo", "audit this folder", "what would a change hit", a second brain, team brain or context map, or turning transcripts and research into material for lectures, scripts or docs.
+description: Design a process, idea or body of knowledge into an ICM (Interpretable Context Methodology) workspace, where folder structure is the agent architecture, or restructure an existing folder, repo or vault into one. Use for "make this an ICM", "ICM this", "build me a workspace", "structure this for agents", "map this repo", "audit this folder", "what would a change hit", a second brain, team brain or context map, setting up engineering maps and module contracts, or turning transcripts and research into material for lectures, scripts or docs.
 license: MIT
 ---
 
@@ -17,7 +17,7 @@ Every ICM starts from these ten. They are defaults: when you know what works and
 1. **One folder, one job** (Unix, Parnas). Each folder does a single step or holds a single kind of thing, and states its own purpose in a file inside itself. The structure is the documentation.
 2. **A small, stable entry file.** `AGENTS.md` at the root answers "where am I, where does everything live, where do I go for task X" and nothing else. Under ~60 lines; it routes and never holds content. A tool that looks for another file name gets a one-line pointer to it, never a second copy (see [references/core.md](references/core.md), Naming).
 3. **Numbering encodes order.** `01_`, `02_`, ... where sequence matters.
-4. **Every working folder has a contract.** A `CONTEXT.md`: what it reads (inputs), what it does (process), what it writes (outputs), how it is checked. See [assets/templates/stage-CONTEXT.md](assets/templates/stage-CONTEXT.md).
+4. **Every working folder has a contract.** For code modules use `SUMMARY.md`. For a workflow use a `CONTEXT.md`: what it reads (inputs), what it does (process), what it writes (outputs), how it is checked. See [assets/templates/stage-CONTEXT.md](assets/templates/stage-CONTEXT.md).
 5. **Factory vs. product** (continuous delivery). Reference material (rules, voice, schemas, templates: stable across runs) lives apart from working artifacts (outputs, drafts: new every run), because they ask different things of the model: references constrain, inputs are worked on. Configure the factory once; the product is what each run emits.
 6. **Every step ends at a check** (Horvitz, Shneiderman). Each output is a plain file a person can open, edit and save. Nothing moves on until it passes the check its stage names under `## Check`: a person, a script, or a small model. A check that isn't a person writes `check.md` beside the output, first line `pass` or `fail: <why>`; a fail stops the run there. The stop is the point: a wrong turn caught here is not amplified downstream.
 7. **Load only what the step needs.** A step reads its contract, its references and its inputs, never the whole workspace: under about 8,000 tokens. Prevent, don't compress.
@@ -31,6 +31,10 @@ Every ICM starts from these ten. They are defaults: when you know what works and
 - **Restructure**: an existing folder, repo, or vault that needs ICM structure.
 
 Some forms bring their own pipeline (System map; Knowledge bundle from sources). Their reference says which steps it replaces.
+
+### Software projects in either mode
+
+For software workspace setup or repository adoption, follow [Engineering](references/engineering.md) before scaffolding or proposing moves. Use a short AGENTS.md and MAP.md to route by task and scope. Code modules use SUMMARY.md as their contract. Workflow stages use CONTEXT.md. Create independent files first and batch remaining conflicts for the owner. Keep the code layout intact. A read-only audit stays read-only. For an impact analysis alone use the System map at the requested depth. Apply the ordinary forms to non-code work, even inside a Git repository.
 
 ## Three primitives
 

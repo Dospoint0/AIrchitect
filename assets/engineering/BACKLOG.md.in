@@ -1,0 +1,32 @@
+# Backlog
+
+Agents refine notes from TODO.md into entries here (see agent-docs/backlog-workflow.md). Work the owner tables for later moves to DEFERRED.md.
+
+Current phase: unassigned (set by the owner, e.g. 3-bulk-discounts)
+
+Entry format:
+
+```
+### B-001: <short title>
+From TODO: "<the note, word for word>"   (or "From: found by agent", or "From: D-<id>")
+Type: bug | feature | improvement | refactor | design
+Phase: <name assigned by owner, or unassigned>
+Status: needs-clarification | needs-decision | needs-design | ready | in-progress | parked | done
+Size: S | M | L
+Modules: <folders and functions involved>
+What: <the task in concrete terms>
+Done when: <a check that can be run or observed>
+Needs: nothing | <the question>
+Depends on: none | <entry ids>
+Progress (when interrupted): <changed paths, checks, remaining work/blocker>
+```
+
+## Questions for the owner
+
+## Ready
+
+## In progress
+
+## Parked
+
+## Done

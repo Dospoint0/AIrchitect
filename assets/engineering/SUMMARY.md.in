@@ -1,0 +1,26 @@
+# <module>/
+Responsible for: <one responsibility>
+Not responsible for: <neighbor and boundary>
+How it works: <inputs, process, outputs and side effects>
+
+## Public interface
+- <symbol, inputs, outputs, errors and guarantees>
+
+## Files and submodules
+| File or child summary | Holds |
+|---|---|
+
+## Depends on
+<public interfaces consumed>
+
+## Libraries used
+<APIs and corresponding LIBRARIES.md entries>
+
+## Performance-critical
+<measured hot paths>
+
+## Gotchas
+<invariants and failure modes>
+
+## Tests
+<paths, commands and expected outcomes>

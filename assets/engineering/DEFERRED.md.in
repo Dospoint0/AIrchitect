@@ -1,0 +1,28 @@
+# Deferred
+
+Changes, fixes and decisions the owner likes but has tabled for a later phase, for example because they are too complicated for the current one. They are postponed, not blocked. Only the main agent edits this file, and only on the owner's word (see agent-docs/backlog-workflow.md, "Deferred work").
+
+- BACKLOG.md "Parked": waits on an answer; resumes as soon as the owner answers.
+- DEFERRED.md: the owner chose to wait; resumes when its "Revisit" trigger is met and the owner agrees.
+
+At the start of each phase, the main agent checks every "Revisit" trigger and asks the owner about the ones that are met.
+
+Entry format:
+
+```
+### D-001: <short title>
+Tabled: YYYY-MM-DD, during phase <name>
+Type: bug | feature | improvement | refactor | design | decision
+Origin: <B-012, a decision, or the owner's note, word for word>
+What: <the change in concrete terms>
+Why deferred: <the owner's words, e.g. "too complicated for this phase">
+Revisit: next phase | phase <name> | when <condition, e.g. "after the db/ migration">
+Work already done: none | <branch deferred/D-001-..., notes, tests>
+Notes: <modules involved, known risks, options already considered>
+```
+
+## Deferred
+
+## Brought back
+
+<!-- Move entries here when the owner brings them back: add the date and the new backlog id, e.g. "2027-02-01 -> B-031". -->

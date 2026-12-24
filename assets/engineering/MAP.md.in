@@ -1,0 +1,43 @@
+# {{PROJECT_NAME}}
+What it is: <one sentence>
+How it runs: <entry point(s)>
+Language and comments: <language and version; comment format, e.g. Python docstrings with In / Out / Why>
+
+## Commands
+- Install: <command>
+- Run: <command>
+- Test all: <command> | one module: <command>
+- Lint / format: <command>
+- Default branch: <e.g. main>
+
+## Modules (top-level)
+| Folder | Responsible for | Depends on |
+|---|---|---|
+
+## Common tasks -> where to start
+- <task> -> `<folder>/SUMMARY.md`
+
+## Glossary
+- <term>: <meaning in this project>
+
+## Conventions (decided by the owner; see DECISIONS.md)
+- none yet
+
+## Pre-approved (no need to ask)
+- Libraries: none yet
+- Patterns: none yet
+
+## Do not read
+<generated, vendored and build-output folders>
+
+## Project overrides
+none
+
+## Rules by scope
+
+| Paths or activities | Required guide and section | Applicable decision or public contract |
+|---|---|---|
+| <actual scope> | <verified relative path and heading> | <relevant reference> |
+
+Include cross-cutting rules for tests, shared types and configuration where applicable.
+Link existing sources once. Record confirmed gaps explicitly. Remove example rows after setup.
