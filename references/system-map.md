@@ -26,6 +26,8 @@ Product language and file/type names often disagree. State both once in the cata
 
 ## Where it lives
 
+For an [engineering workspace](engineering.md), first check whether the module summaries already answer the question. Put any approved local impact shelf in `agent-docs/map/`, routed from `MAP.md`. Link cards to summaries for interfaces and tests. For other workspaces follow the defaults below.
+
 Propose before writing. Prefer a `map/` shelf next to existing orientation (`developer-docs/`, `docs/`, vault root) so the subject's entry file (`AGENTS.md`, `CLAUDE.md` or whatever it already uses) can add one routing row. Do not drop a map inside `src/` or scatter cards through the tree you are mapping. The map's entry file is `map/AGENTS.md`.
 
 ## Target tree (smallest that carries the work)

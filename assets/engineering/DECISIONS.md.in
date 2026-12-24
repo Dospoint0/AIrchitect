@@ -1,0 +1,12 @@
+# Decisions
+
+Decisions made by the owner. Agents check this file before asking a question, and add an entry after each decision. A decision the owner tables for later goes in DEFERRED.md instead.
+
+Entry format:
+
+```
+## YYYY-MM-DD: <what was decided>
+Decided: <option chosen>. Options considered: <list>.
+Reason given: <the owner's words, if any>
+Affects: <folders>
+```

@@ -1,0 +1,28 @@
+# Engineering workspace
+
+## Before acting, including delegated work
+
+1. Identify the task, affected paths and contracts. Check relevant [map rows](MAP.md), [decisions](DECISIONS.md), nested instructions and the owning contract. Follow their applicable rules through each level.
+2. Match **all** activities below. Read only the indicated sections and applicable project rules. Reuse current context. Recheck when scope changes, including tests, config and side effects.
+3. If required guidance is missing, unclear or conflicting, pause that part. Find the source or bring the decision to the owner through the main agent. Continue independent work.
+
+The owner decides architecture, dependencies, design, wording and assets. Preserve existing work, secrets and governing instructions. Keep agent docs local. Only the main agent handles Git writes and shared records. Report actual checks and gaps.
+
+## Required reading by activity
+
+Read relevant sections only. Paths in guides are project-relative unless stated otherwise.
+
+| Activity | Read before proceeding |
+|---|---|
+| Discover or assess impact | [Discovery](agent-docs/discovery.md). For complex discovery use [navigation](agent-docs/navigation.md) |
+| Edit files | [Workflow and verification](agent-docs/change.md) |
+| Write or change code | [Code and documentation](agent-docs/code.md). Use relevant [implementation sections](agent-docs/writing-code.md) |
+| UI, interaction, display text or assets | Relevant [design and asset rules](agent-docs/design-and-assets.md) |
+| Dependency selection or update | [Libraries](agent-docs/libraries.md) and affected [records](LIBRARIES.md) |
+| Architecture or unresolved decision | [Authority](agent-docs/authority.md) and applicable [escalation](agent-docs/escalation.md) or [blocker](agent-docs/blockers.md) procedure |
+| Adoption or migration | [Adopting code](agent-docs/adopting-code.md) |
+| Map or document | [Documentation](agent-docs/documentation.md) and relevant [templates](agent-docs/docs-templates.md) |
+| Delegate or integrate | [Sub-agents](agent-docs/sub-agents.md) |
+| Triage or run a phase on request | [Backlog workflow](agent-docs/backlog-workflow.md) |
+| Git operation | [Git](agent-docs/git.md) for the operation |
+| Report | [Finishing](agent-docs/finishing.md) report section and applicable checks |

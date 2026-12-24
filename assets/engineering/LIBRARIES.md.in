@@ -1,0 +1,15 @@
+# Libraries
+
+One entry per library this project uses (see agent-docs/libraries.md).
+
+Entry format:
+
+```
+## <library> (<version>)
+What it does for us: <one line>
+Used in: <folders>
+What we use: <functions or classes>
+Why this one: <the owner's decision, or a link to DECISIONS.md>
+Gotchas: <anything surprising>
+Docs: <link to the official docs>
+```

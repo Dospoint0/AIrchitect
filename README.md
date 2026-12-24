@@ -7,6 +7,26 @@ ICM (Interpretable Context Methodology) replaces orchestration code with structu
 - Paper: [Interpretable Context Methodology: Folder Structure as Agent Architecture](https://arxiv.org/abs/2603.16021) (Van Clief & McDermott)
 - Community: [Clief Notes](https://www.skool.com/cliefnotes)
 
+## Software projects
+
+This fork adds a [software engineering workflow](references/engineering.md) to ICM Architect. Ask your agent to “set up this repository for engineering work” or run the following from the skill directory with Python 3.9 or newer. The target directory must already exist.
+
+```sh
+python3 -I scripts/engineering.py /path/to/project
+python3 -I scripts/engineering.py /path/to/project --apply
+python3 -I scripts/links.py /path/to/project
+```
+
+The first command previews changes. The second creates missing files, preserves existing content and lists conflicts together for owner review. Exit code 1 means decisions remain. An entry file that depends on disputed guidance waits for resolution. In Git projects the installer adds local exclusions in `.git/info/exclude`. For a plain folder, rerun after `git init` before staging. Never commit generated engineering notes.
+
+The fork includes [blank templates](assets/engineering/) and [topic guides](references/engineering/). No separate Template directory is needed.
+
+- Start at `AGENTS.md`. Fill `MAP.md` with verified commands, module boundaries and rules by scope. Each agent follows the routes for its task, including shared interfaces. Recheck when scope expands.
+- Copy [SUMMARY.md.in](assets/engineering/SUMMARY.md.in) to `SUMMARY.md` inside each actual code module as you adopt it. Use [CONTEXT.md](assets/templates/stage-CONTEXT.md) for workflow stages.
+- Keep owner decisions and library choices in their own records. Triage `TODO.md` into `BACKLOG.md` on request. Only the owner moves work to `DEFERRED.md`.
+
+For example, an agent wiring a UI control reads the design rules and the API contract. If the endpoint must change, the agent brings the boundary change to the owner before proceeding.
+
 ## What it does
 
 Two modes:
